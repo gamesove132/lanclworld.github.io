@@ -6,12 +6,13 @@
 <meta name="color-scheme" content="dark light">
 <title>LankciWorld</title>
 <script>(function(){try{var t=localStorage.getItem("lwTheme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
+<script>(function(){try{var s=localStorage.getItem("lwSeason"),m=new Date().getMonth();if(s!=="winter"&&s!=="classic")s="winter";if(s==="winter")document.documentElement.setAttribute("data-season","winter");}catch(e){}})();</script>
 <link rel="icon" type="image/png" href="logo.png">
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Exo+2:wght@400;600&display=swap');
-:root{--or:#ff6a00;--od:#cc4400;--gr:#22c55e;--rd:#ef4444;--bl:#3b82f6;--bg:#080808;--s1:#111;--s2:#181818;--br:#2a2a2a;--mu:#666;--tx:#e8e8e8;--tw:#fff;--t2:#bbb;--t3:#ccc;--hdg:#1f0c00;--hbr:#201000;--nav:rgba(6,6,6,.97);--nbr:#181818;--pb:#1e1e1e;--hov:#383838;--ft:#282828;--fbr:#111;--sh:rgba(0,0,0,.6);--sh0:transparent;--pc:#4ade80;--glow:rgba(255,106,0,.5);color-scheme:dark;}
-:root[data-theme="light"]{--bg:#f4f5f8;--s1:#fff;--s2:#eef0f4;--br:#dcdfe6;--mu:#6b7280;--tx:#1b1e25;--tw:#0b0d12;--t2:#4a5161;--t3:#394050;--hdg:#ffe7d1;--hbr:#f1d6bd;--nav:rgba(255,255,255,.92);--nbr:#e2e4ea;--pb:#e3e6ec;--hov:#c4c9d4;--ft:#8b92a1;--fbr:#e2e4ea;--sh:rgba(24,30,45,.16);--sh0:rgba(24,30,45,.07);--pc:#15803d;--glow:rgba(255,106,0,.2);color-scheme:light;}
-@media(prefers-color-scheme:light){:root:not([data-theme]){--bg:#f4f5f8;--s1:#fff;--s2:#eef0f4;--br:#dcdfe6;--mu:#6b7280;--tx:#1b1e25;--tw:#0b0d12;--t2:#4a5161;--t3:#394050;--hdg:#ffe7d1;--hbr:#f1d6bd;--nav:rgba(255,255,255,.92);--nbr:#e2e4ea;--pb:#e3e6ec;--hov:#c4c9d4;--ft:#8b92a1;--fbr:#e2e4ea;--sh:rgba(24,30,45,.16);--sh0:rgba(24,30,45,.07);--pc:#15803d;--glow:rgba(255,106,0,.2);color-scheme:light;}}
+:root{--or:#ff6a00;--od:#cc4400;--orr:255,106,0;--gr:#22c55e;--rd:#ef4444;--bl:#3b82f6;--bg:#080808;--s1:#111;--s2:#181818;--br:#2a2a2a;--mu:#666;--tx:#e8e8e8;--tw:#fff;--t2:#bbb;--t3:#ccc;--hdg:#1f0c00;--hbr:#201000;--nav:rgba(6,6,6,.97);--nbr:#181818;--pb:#1e1e1e;--hov:#383838;--ft:#282828;--fbr:#111;--sh:rgba(0,0,0,.6);--sh0:transparent;--pc:#4ade80;--glow:rgba(var(--orr),.5);color-scheme:dark;}
+:root[data-theme="light"]{--bg:#f4f5f8;--s1:#fff;--s2:#eef0f4;--br:#dcdfe6;--mu:#6b7280;--tx:#1b1e25;--tw:#0b0d12;--t2:#4a5161;--t3:#394050;--hdg:#ffe7d1;--hbr:#f1d6bd;--nav:rgba(255,255,255,.92);--nbr:#e2e4ea;--pb:#e3e6ec;--hov:#c4c9d4;--ft:#8b92a1;--fbr:#e2e4ea;--sh:rgba(24,30,45,.16);--sh0:rgba(24,30,45,.07);--pc:#15803d;--glow:rgba(var(--orr),.2);color-scheme:light;}
+@media(prefers-color-scheme:light){:root:not([data-theme]){--bg:#f4f5f8;--s1:#fff;--s2:#eef0f4;--br:#dcdfe6;--mu:#6b7280;--tx:#1b1e25;--tw:#0b0d12;--t2:#4a5161;--t3:#394050;--hdg:#ffe7d1;--hbr:#f1d6bd;--nav:rgba(255,255,255,.92);--nbr:#e2e4ea;--pb:#e3e6ec;--hov:#c4c9d4;--ft:#8b92a1;--fbr:#e2e4ea;--sh:rgba(24,30,45,.16);--sh0:rgba(24,30,45,.07);--pc:#15803d;--glow:rgba(var(--orr),.2);color-scheme:light;}}
 :root[data-theme="light"] [style*="#ffd700"]{--rc:#b8860b!important}:root[data-theme="light"] [style*="#ffff00"]{--rc:#ca8a04!important}:root[data-theme="light"] [style*="#32cd32"]{--rc:#16a34a!important}:root[data-theme="light"] [style*="#00d4ff"]{--rc:#0891b2!important}:root[data-theme="light"] [style*="#22c55e"]{--rc:#16a34a!important}:root[data-theme="light"] .rn[style*="#444"],:root[data-theme="light"] .pr[style*="#333"],:root[data-theme="light"] h3[style*="#444"]{color:#9aa0ac!important}:root[data-theme="light"] .bb[style*="#1c1c1c"]{background:#e5e7eb!important;color:#9aa0ac!important}:root[data-theme="light"] .kt[style*="#333"]{color:#9aa0ac!important;border-color:#e5e7eb!important}
 @media(prefers-color-scheme:light){:root:not([data-theme]) [style*="#ffd700"]{--rc:#b8860b!important}:root:not([data-theme]) [style*="#ffff00"]{--rc:#ca8a04!important}:root:not([data-theme]) [style*="#32cd32"]{--rc:#16a34a!important}:root:not([data-theme]) [style*="#00d4ff"]{--rc:#0891b2!important}:root:not([data-theme]) [style*="#22c55e"]{--rc:#16a34a!important}:root:not([data-theme]) .rn[style*="#444"],:root:not([data-theme]) .pr[style*="#333"],:root:not([data-theme]) h3[style*="#444"]{color:#9aa0ac!important}:root:not([data-theme]) .bb[style*="#1c1c1c"]{background:#e5e7eb!important;color:#9aa0ac!important}:root:not([data-theme]) .kt[style*="#333"]{color:#9aa0ac!important;border-color:#e5e7eb!important}}
 html.thm-anim,html.thm-anim *{transition:background-color .3s ease,color .3s ease,border-color .3s ease,box-shadow .3s ease,fill .3s ease,stroke .3s ease!important;}
@@ -21,7 +22,7 @@ body{font-family:'Exo 2','Segoe UI',sans-serif;background:var(--bg);color:var(--
 
 /* HEADER */
 header{position:relative;padding:36px 16px 28px;text-align:center;background:linear-gradient(180deg,var(--hdg),var(--bg));border-bottom:1px solid var(--hbr);overflow:hidden;}
-header::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 50% -10%,rgba(255,106,0,.2),transparent 60%);pointer-events:none;}
+header::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 50% -10%,rgba(var(--orr),.2),transparent 60%);pointer-events:none;}
 .pt{position:absolute;border-radius:50%;background:var(--or);pointer-events:none;}
 @keyframes fup{0%{opacity:0;transform:translateY(0)}20%{opacity:.5}100%{opacity:0;transform:translateY(-100px)}}
 h1{font-family:'Orbitron',monospace;font-size:clamp(22px,8vw,58px);font-weight:900;color:var(--tw);letter-spacing:clamp(1px,1.5vw,8px);text-shadow:0 0 40px var(--glow);position:relative;z-index:1;}
@@ -53,7 +54,7 @@ nav{background:var(--nav);backdrop-filter:blur(12px);-webkit-backdrop-filter:blu
 .nvl{display:flex;align-items:center;gap:2px;flex:1;justify-content:center;}
 .nvl button{background:transparent;border:1px solid transparent;color:var(--mu);font-weight:600;text-transform:uppercase;font-size:clamp(9px,2.1vw,12px);letter-spacing:1px;cursor:pointer;padding:7px 9px;border-radius:6px;font-family:'Exo 2','Segoe UI',sans-serif;transition:color .2s,background .2s,border-color .2s;-webkit-tap-highlight-color:transparent;white-space:nowrap;}
 .nvl button:hover,.nvl button.active{color:var(--or);}
-.nvl button.active{border-color:rgba(255,106,0,.25);background:rgba(255,106,0,.06);}
+.nvl button.active{border-color:rgba(var(--orr),.25);background:rgba(var(--orr),.06);}
 .lsw{display:flex;gap:3px;flex-shrink:0;margin-left:4px;position:relative;}
 .lb{background:transparent;color:var(--mu);border:1px solid var(--br);padding:5px 10px;border-radius:5px;cursor:pointer;font-size:10px;font-family:'Exo 2','Segoe UI',sans-serif;font-weight:600;letter-spacing:1px;transition:all .2s;-webkit-tap-highlight-color:transparent;}
 .lb.active{background:var(--or);border-color:var(--or);color:#fff;}
@@ -86,7 +87,7 @@ nav{background:var(--nav);backdrop-filter:blur(12px);-webkit-backdrop-filter:blu
 .fc h3{font-family:'Orbitron',monospace;font-size:clamp(10px,2.2vw,13px);font-weight:700;color:var(--rc,var(--or));margin-bottom:10px;padding-bottom:8px;border-bottom:1px solid var(--br);}
 .fl{list-style:none;font-size:clamp(11px,2.5vw,13px);color:var(--t2);line-height:1.8;}
 .fl li::before{content:"▸ ";color:var(--or);}
-.kt{background:rgba(255,106,0,.1);color:var(--or);border:1px solid rgba(255,106,0,.2);padding:4px 8px;border-radius:6px;font-size:clamp(9px,2vw,11px);font-family:'Orbitron',monospace;font-weight:700;display:block;text-align:center;margin-top:10px;letter-spacing:1px;}
+.kt{background:rgba(var(--orr),.1);color:var(--or);border:1px solid rgba(var(--orr),.2);padding:4px 8px;border-radius:6px;font-size:clamp(9px,2vw,11px);font-family:'Orbitron',monospace;font-weight:700;display:block;text-align:center;margin-top:10px;letter-spacing:1px;}
 
 /* RULES */
 .rb{box-shadow:0 1px 3px var(--sh0);background:var(--s1);border:1px solid var(--br);border-radius:16px;padding:20px 16px;}
@@ -98,7 +99,7 @@ nav{background:var(--nav);backdrop-filter:blur(12px);-webkit-backdrop-filter:blu
 .rnm{font-family:'Orbitron',monospace;font-size:10px;color:var(--or);font-weight:700;min-width:26px;padding-top:1px;flex-shrink:0;}
 .rt{color:var(--t3);line-height:1.5;}
 .rt b{color:var(--tw);}
-.pun{display:inline-block;margin-top:3px;background:rgba(255,106,0,.1);border:1px solid rgba(255,106,0,.2);color:var(--or);font-size:10px;padding:1px 6px;border-radius:4px;font-weight:600;}
+.pun{display:inline-block;margin-top:3px;background:rgba(var(--orr),.1);border:1px solid rgba(var(--orr),.2);color:var(--or);font-size:10px;padding:1px 6px;border-radius:4px;font-weight:600;}
 
 /* КОМАНДА (лишено на випадок повернення) */
 .team-section{margin-bottom:40px;}
@@ -155,7 +156,7 @@ footer span{color:var(--or);}
 .thb svg{display:block;}
 .thb:hover{border-color:var(--or);}
 .thb:active{transform:scale(.94);}
-.thb.active{background:rgba(255,106,0,.16);border-color:var(--or);}
+.thb.active{background:rgba(var(--orr),.16);border-color:var(--or);}
 
 /* SOCIAL ICONS */
 .soc{display:flex;gap:3px;flex-shrink:0;margin-left:4px;}
@@ -176,7 +177,7 @@ footer span{color:var(--or);}
 .acts .bb{flex:1;min-width:0;}
 .pb{flex-shrink:0;width:38px;border:1px solid var(--br);border-radius:7px;background:var(--s2);color:var(--mu);cursor:pointer;display:flex;align-items:center;justify-content:center;transition:color .2s,border-color .2s,background .2s,transform .15s;-webkit-tap-highlight-color:transparent;}
 .pb:hover,.pb[aria-expanded="true"]{color:var(--rc,var(--or));border-color:var(--rc,var(--or));}
-.pb[aria-expanded="true"]{background:rgba(255,106,0,.08);}
+.pb[aria-expanded="true"]{background:rgba(var(--orr),.08);}
 .pb:active{transform:scale(.94);}
 .pb:focus-visible{outline:2px solid var(--or);outline-offset:2px;}
 .pd{display:grid;grid-template-rows:0fr;margin-top:-8px;transition:grid-template-rows .3s cubic-bezier(.4,0,.2,1),margin-top .3s;}
@@ -229,7 +230,7 @@ footer span{color:var(--or);}
 .sp-td{white-space:pre-wrap;overflow-wrap:anywhere;color:var(--t3);font-size:13px;line-height:1.5;margin-top:6px;}
 .sp-tm{font-size:11px;color:var(--mu);margin-top:8px;display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;}
 .sp-st{font-weight:700;padding:1px 8px;border-radius:999px;border:1px solid var(--br);}
-.sp-st.s-open{color:var(--or);border-color:rgba(255,106,0,.4);}
+.sp-st.s-open{color:var(--or);border-color:rgba(var(--orr),.4);}
 .sp-st.s-in_progress{color:var(--bl);border-color:rgba(59,130,246,.4);}
 .sp-st.s-resolved{color:var(--pc);border-color:rgba(34,197,94,.4);}
 .sp-st.s-closed{color:var(--mu);}
@@ -239,15 +240,15 @@ footer span{color:var(--or);}
 .ac-tabs{display:flex;gap:6px;margin-bottom:4px;}
 .ac-tab{flex:1;background:var(--s2);border:1px solid var(--br);color:var(--t2);font-family:'Exo 2','Segoe UI',sans-serif;font-weight:700;font-size:12px;letter-spacing:1px;text-transform:uppercase;padding:10px 8px;border-radius:8px;cursor:pointer;transition:border-color .2s,color .2s,background .2s;}
 .ac-tab:hover{border-color:var(--or);color:var(--or);}
-.ac-tab.active{border-color:var(--or);color:var(--or);background:rgba(255,106,0,.06);}
+.ac-tab.active{border-color:var(--or);color:var(--or);background:rgba(var(--orr),.06);}
 .ac-tab:focus-visible,.sp-btn:focus-visible,.sp-btn2:focus-visible{outline:2px solid var(--or);outline-offset:2px;}
 .ac-row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:10px 0;border-bottom:1px solid var(--br);font-size:14px;}
 .ac-row:last-of-type{border-bottom:0;}
 .ac-k{color:var(--mu);flex-shrink:0;}
 .ac-v{color:var(--tw);font-weight:600;text-align:right;overflow-wrap:anywhere;}
-.ac-badge{display:inline-block;margin-left:8px;padding:1px 8px;border-radius:999px;border:1px solid rgba(255,106,0,.4);color:var(--or);font-size:11px;font-weight:700;}
+.ac-badge{display:inline-block;margin-left:8px;padding:1px 8px;border-radius:999px;border:1px solid rgba(var(--orr),.4);color:var(--or);font-size:11px;font-weight:700;}
 .ac-ol{margin:8px 0 4px 20px;font-size:13px;line-height:1.55;color:var(--t3);}
-.ac-pend{background:var(--s2);border:1px solid rgba(255,106,0,.35);border-radius:10px;padding:12px;margin:4px 0 8px;font-size:13px;line-height:1.5;color:var(--t3);}
+.ac-pend{background:var(--s2);border:1px solid rgba(var(--orr),.35);border-radius:10px;padding:12px;margin:4px 0 8px;font-size:13px;line-height:1.5;color:var(--t3);}
 .ac-pend strong{color:var(--tw);}
 .ac-pp{margin-top:6px;}
 .ac-cd{font-weight:700;color:var(--or);font-variant-numeric:tabular-nums;}
@@ -283,7 +284,7 @@ textarea.sp-in{resize:vertical;font-family:inherit;}
 .lmenu.r{left:auto;right:0;}
 .lsw.open .lmenu{opacity:1;visibility:visible;transform:none;transition-delay:0s;}
 .lmenu .lb{display:flex;align-items:center;gap:10px;width:100%;border:0;padding:9px 10px;font-size:12px;letter-spacing:.5px;text-align:left;border-radius:5px;}
-.lmenu .lb:hover{background:rgba(255,106,0,.12);color:var(--or);}
+.lmenu .lb:hover{background:rgba(var(--orr),.12);color:var(--or);}
 .lmenu .lb.active:hover{background:var(--or);color:#fff;}
 .lmenu .lc{font-weight:700;min-width:22px;letter-spacing:1px;}
 .lmenu .ln{font-weight:600;}
@@ -295,7 +296,7 @@ textarea.sp-in{resize:vertical;font-family:inherit;}
 @media(min-width:600px){.grid.cols,.grid.cols>.gcol{gap:14px;}}
 
 /* LANKCI AI */
-.ai-btn{position:fixed;right:16px;bottom:16px;z-index:1100;width:46px;height:46px;border:0;border-radius:12px;background:var(--or);color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 6px 18px rgba(255,106,0,.35);transition:transform .2s,background .2s;-webkit-tap-highlight-color:transparent;}
+.ai-btn{position:fixed;right:16px;bottom:16px;z-index:1100;width:46px;height:46px;border:0;border-radius:12px;background:var(--or);color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 6px 18px rgba(var(--orr),.35);transition:transform .2s,background .2s;-webkit-tap-highlight-color:transparent;}
 .ai-btn:hover{transform:scale(1.07);background:var(--od);}
 .ai-btn:active{transform:scale(.95);}
 .ai-btn::after{content:'';position:absolute;inset:0;border-radius:12px;border:2px solid var(--or);opacity:0;pointer-events:none;animation:aiping 3s ease-out infinite;}
@@ -345,7 +346,7 @@ textarea.sp-in{resize:vertical;font-family:inherit;}
 .ai-pv span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
 .ai-pv button{background:transparent;border:0;color:var(--mu);font-size:20px;line-height:1;cursor:pointer;padding:0 4px;}
 .ai-in .ai-att{background:transparent;border:1px solid var(--br);color:var(--mu);}
-.ai-in .ai-att:hover{background:rgba(255,106,0,.12);color:var(--or);}
+.ai-in .ai-att:hover{background:rgba(var(--orr),.12);color:var(--or);}
 .ai-img{display:block;max-width:100%;max-height:180px;border-radius:8px;}
 .ai-m.me.img{background:transparent;padding:0;}
 .ai-src{margin-top:8px;padding-top:6px;border-top:1px solid var(--br);font-size:12px;color:var(--mu);}
@@ -381,6 +382,34 @@ textarea.sp-in{resize:vertical;font-family:inherit;}
 .ai-card .ai-cn{font-size:11px;color:var(--mu);font-style:italic;}
 .ai-card .ai-go{margin:4px 0 0!important;align-self:flex-start;padding:5px 10px;border:1px solid var(--or);border-radius:8px;font-size:12px;}
 @media(prefers-reduced-motion:reduce){.ai-skel{animation:none;}}
+/* ❄ ЗИМОВИЙ ДИЗАЙН: вмикається атрибутом data-season="winter" (див. кнопку ❄ у меню). Класичний дизайн — без цього атрибута. */
+:root[data-season="winter"]{--or:#5cc8ff;--od:#2a8fd0;--orr:92,200,255;--glow:rgba(92,200,255,.45);--hdg:#06182b;--hbr:#0f2a44;}
+:root[data-season="winter"][data-theme="light"]{--or:#1b7fc4;--od:#14609a;--orr:27,127,196;--glow:rgba(27,127,196,.22);--hdg:#dff1ff;--hbr:#bcdcf2;}
+@media(prefers-color-scheme:light){:root[data-season="winter"]:not([data-theme]){--or:#1b7fc4;--od:#14609a;--orr:27,127,196;--glow:rgba(27,127,196,.22);--hdg:#dff1ff;--hbr:#bcdcf2;}}
+:root[data-season="winter"] h1{text-shadow:0 0 36px var(--glow),0 0 2px rgba(255,255,255,.6);}
+#snowCv{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:3;display:none;}
+:root[data-season="winter"] #snowCv{display:block;}
+#seasonBtn{font-size:14px;}
+</style>
+<style id="winterPlus">
+/* ❄ ЗИМА ПЛЮС: повністю зимова атмосфера (діє лише при data-season="winter") */
+:root[data-season="winter"]{--wsky:linear-gradient(180deg,#071a33 0%,#0a2447 45%,#0b1b36 100%);--wc1:rgba(20,48,84,.82);--wc2:rgba(8,20,40,.9);--wbr:rgba(140,210,255,.28);--wsh:rgba(92,200,255,.22);--wst:1;--waur:.55;--bg:#071a33;--s1:#0d2240;--s2:#12294a;--br:#25466e;--nav:rgba(7,22,44,.82);--nbr:#1c3a5e;--mu:#7f9bbd;--tx:#e6f3ff;--ft:#6f8fb5;--fbr:#12294a;}
+:root[data-season="winter"][data-theme="light"]{--wsky:linear-gradient(180deg,#d7ecfb 0%,#eaf5fd 50%,#f7fbff 100%);--wc1:rgba(255,255,255,.88);--wc2:rgba(226,241,252,.92);--wbr:rgba(27,127,196,.28);--wsh:rgba(27,127,196,.16);--wst:0;--waur:.25;--bg:#eaf5fd;--s1:#fff;--s2:#e3f0fa;--br:#bcdcf2;--nav:rgba(240,248,255,.88);--nbr:#c9e2f4;--mu:#5d7a96;--tx:#12304a;--tw:#0b2540;--ft:#7b97b2;--fbr:#c9e2f4;}
+@media(prefers-color-scheme:light){:root[data-season="winter"]:not([data-theme]){--wsky:linear-gradient(180deg,#d7ecfb 0%,#eaf5fd 50%,#f7fbff 100%);--wc1:rgba(255,255,255,.88);--wc2:rgba(226,241,252,.92);--wbr:rgba(27,127,196,.28);--wsh:rgba(27,127,196,.16);--wst:0;--waur:.25;--bg:#eaf5fd;--s1:#fff;--s2:#e3f0fa;--br:#bcdcf2;--nav:rgba(240,248,255,.88);--nbr:#c9e2f4;--mu:#5d7a96;--tx:#12304a;--tw:#0b2540;--ft:#7b97b2;--fbr:#c9e2f4;}}
+html[data-season="winter"]{background:var(--bg);scrollbar-color:var(--or) var(--s2);}
+html[data-season="winter"] body{background:transparent;}
+html[data-season="winter"] body::before{content:'';position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse 45% 40% at 25% 12%,rgba(80,255,200,calc(.22*var(--waur)*1.8)),transparent 70%),radial-gradient(ellipse 45% 40% at 65% 8%,rgba(92,160,255,calc(.26*var(--waur)*1.8)),transparent 70%),radial-gradient(ellipse 35% 35% at 90% 18%,rgba(190,110,255,calc(.2*var(--waur)*1.8)),transparent 70%),var(--wsky);}
+html[data-season="winter"] body::after{content:'';position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:var(--wst);background:radial-gradient(1px 1px at 12% 18%,#fff,transparent),radial-gradient(1px 1px at 33% 8%,#cfe9ff,transparent),radial-gradient(1.5px 1.5px at 52% 22%,#fff,transparent),radial-gradient(1px 1px at 71% 12%,#cfe9ff,transparent),radial-gradient(1.5px 1.5px at 90% 26%,#fff,transparent),radial-gradient(1px 1px at 8% 48%,#cfe9ff,transparent),radial-gradient(1px 1px at 64% 44%,#fff,transparent),radial-gradient(1px 1px at 94% 58%,#cfe9ff,transparent);}
+html[data-season="winter"] h1{background:linear-gradient(180deg,#fff 10%,#a9e0ff 55%,#5cc8ff);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;}
+html[data-season="winter"][data-theme="light"] h1{background:linear-gradient(180deg,#2d8fd6,#0b3d6b);-webkit-background-clip:text;background-clip:text;}
+@media(prefers-color-scheme:light){html[data-season="winter"]:not([data-theme]) h1{background:linear-gradient(180deg,#2d8fd6,#0b3d6b);-webkit-background-clip:text;background-clip:text;}}
+html[data-season="winter"] nav{box-shadow:0 4px 12px var(--wsh);}
+html[data-season="winter"] .card,html[data-season="winter"] .fc,html[data-season="winter"] .sp-box{background:linear-gradient(160deg,var(--wc1),var(--wc2));border-color:var(--wbr);box-shadow:0 4px 12px var(--wsh),inset 0 1px 0 rgba(255,255,255,.2);}
+html[data-season="winter"] .card,html[data-season="winter"] .fc{transition:transform .2s,border-color .2s;}
+html[data-season="winter"] .card:hover,html[data-season="winter"] .fc:hover{transform:translateY(-3px);border-color:var(--or);}
+html[data-season="winter"] .sp-in,html[data-season="winter"] .sp-ta{background:rgba(255,255,255,.06);border-color:var(--wbr);}
+html[data-season="winter"][data-theme="light"] .sp-in,html[data-season="winter"][data-theme="light"] .sp-ta{background:#fff;}
+html[data-season="winter"] ::selection{background:var(--or);color:#04121f;}
 </style>
 </head>
 <body>
@@ -420,6 +449,7 @@ textarea.sp-in{resize:vertical;font-family:inherit;}
     <button type="button" role="option" aria-selected="false" class="lb"        id="lb-fr"><span class="lc">FR</span><span class="ln">Français</span></button>
   </div>
 </div>
+<button type="button" class="thb" id="seasonBtn" aria-pressed="false" title="Зимовий дизайн" aria-label="Зимовий дизайн">❄</button>
 <div class="thm" id="thm" role="group" aria-label="Theme / Тема">
   <button type="button" class="thb" data-m="light" title="Світла / Light" aria-label="Світла / Light"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
   <button type="button" class="thb" data-m="auto" title="Як на пристрої / Auto" aria-label="Як на пристрої / Auto"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></button>
@@ -816,38 +846,45 @@ function setOn(online,max){
   document.getElementById('pln').textContent=online+'/'+max;
 }
 
+var SBU='https://gnihbplmupknrcpbpzdp.supabase.co',SBK='sb_publishable_pf9CORZo-qpF-bs__h3JHQ_0wLmxPGs';
+function getOv(){
+  return fetch(SBU+'/rest/v1/rpc/get_server_status',{method:'POST',headers:{apikey:SBK,'Content-Type':'application/json'},body:'{}',cache:'no-store'})
+    .then(function(r){return r.ok?r.json():null;}).catch(function(){return null;});
+}
 function fetchStatus(){
   var st=document.getElementById('stxt');
   st.textContent=(UI[lang]&&UI[lang].chk)||(lang==='ua'?'Перевірка...':'Checking...');
   st.style.color='var(--mu)';st._s='chk';
   document.getElementById('sdot').className='sd';
-
+  getOv().then(function(ov){
+    if(ov&&ov.max>0)MAX=ov.max;
+    if(ov&&ov.mode==='online'){setOn(Math.max(0,+ov.online||0),MAX);return;}
+    if(ov&&ov.mode==='offline'){setOff();return;}
+    autoStatus();
+  });
+}
+function autoStatus(){
   var done=false;
   var t=setTimeout(function(){if(!done){done=true;setOff();}},8000);
-
   var p1=fetch("https://api.mcsrvstat.us/3/"+IP+"?_="+Date.now(),{cache:"no-store"})
     .then(function(r){return r.ok?r.json():null;}).catch(function(){return null;});
-
   var p2=fetch("https://api.mcstatus.io/v2/status/java/"+IP,{cache:"no-store"})
     .then(function(r){return r.ok?r.json():null;}).catch(function(){return null;});
-
   Promise.all([p1,p2]).then(function(res){
     if(done)return;
     done=true;clearTimeout(t);
-    var d1=res[0];
-    var d2=res[1];
-    var s1=d1&&d1.online===true;
-    var s2=d2&&d2.online===true;
-    if(s1&&s2){
-      var on=(d1.players&&d1.players.online!=null)?d1.players.online:0;
-      var mx=(d1.players&&d1.players.max)?d1.players.max:MAX;
+    var d1=res[0],d2=res[1];
+    if((d1&&d1.online===true)||(d2&&d2.online===true)){
+      var pl=[d1&&d1.online===true?d1.players:null,d2&&d2.online===true?d2.players:null];
+      var on=0,mx=MAX;
+      pl.forEach(function(p){if(p){if(p.online!=null&&on===0)on=p.online;if(p.max)mx=p.max;}});
       setOn(on,mx);
     }else{
       setOff();
     }
   });
 }
-
+window.lwRefreshStatus=fetchStatus;
 fetchStatus();
 setInterval(fetchStatus,60000);
 
@@ -2085,7 +2122,7 @@ darkhello:`~~~html
 <style>
   body{margin:0;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;background:#0b0b0f;font-family:system-ui,Arial,sans-serif;}
   .btn{padding:14px 34px;font-size:18px;font-weight:600;color:#f2f2f5;background:linear-gradient(145deg,#1d1d25,#101016);border:1px solid #2c2c38;border-radius:14px;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.06);transition:transform .15s,box-shadow .2s,border-color .2s;}
-  .btn:hover{transform:translateY(-2px);border-color:#ff6a00;box-shadow:0 12px 30px rgba(0,0,0,.7),0 0 18px rgba(255,106,0,.35);}
+  .btn:hover{transform:translateY(-2px);border-color:var(--or);box-shadow:0 12px 30px rgba(0,0,0,.7),0 0 18px rgba(var(--orr),.35);}
   .btn:active{transform:scale(.97);}
   .hello{color:#fff;font-size:28px;opacity:0;transform:translateY(10px);transition:opacity .3s,transform .3s;}
   .hello.show{opacity:1;transform:none;}
@@ -2124,8 +2161,8 @@ page:`~~~html
 htmlbtn:`~~~html
 <button id="myBtn" class="button">Натисни мене</button>
 <style>
-  .button { padding: 10px 24px; font-size: 16px; border: 0; border-radius: 10px; background: #ff6a00; color: #fff; cursor: pointer; }
-  .button:hover { background: #cc4400; }
+  .button { padding: 10px 24px; font-size: 16px; border: 0; border-radius: 10px; background: var(--or); color: #fff; cursor: pointer; }
+  .button:hover { background: var(--od); }
 </style>
 <script>
   document.getElementById('myBtn').addEventListener('click', function () {
@@ -2939,6 +2976,32 @@ localReply=function(q){
   }finally{lang=keep;}
   return r;
 };
+/* ═══ Довідка про авторів/ігри, авторське право, вкладки акаунта і стрічки ═══ */
+var DEVKB=[[/toby\s*fox|тобі\s*фокс|тоби\s*фокс|undertale|андертейл|deltarune|дельтарун|megalovania|мегаловані/,'Toby Fox — американський інді-розробник і композитор (нар. 1991). Створив Undertale (2015; гру профінансували на Kickstarter у 2013) та серію Deltarune (розділ 1 — 2018, розділ 2 — 2021, розділи 3–4 — 2025). Сам пише музику до своїх ігор: Megalovania, Hopes and Dreams тощо; також робив музику до Homestuck і Hiveswap. Персонажі, сюжет і музика — його авторське право: у комерційних проєктах (і на платних серверах) використовувати їх без дозволу не можна.','Toby Fox is an American indie developer and composer (b. 1991). He created Undertale (2015, funded on Kickstarter in 2013) and the Deltarune series (chapter 1 in 2018, chapter 2 in 2021, chapters 3–4 in 2025). He writes the music for his games himself (Megalovania, Hopes and Dreams, etc.) and also composed for Homestuck and Hiveswap. The characters, story and music are his copyright, so they must not be used in commercial projects (or paid servers) without permission.'],
+[/rockstar|рокстар|рокстер|\bgta\b|гта\s|red dead|ред дед|max payne|макс пейн/,'Rockstar Games — американський розробник і видавець, заснований 1998 року в Нью-Йорку (Сем і Ден Гаузери, Террі Донован, Джеймі Кінг, Гері Формен); входить до Take-Two Interactive. Серії: Grand Theft Auto, Red Dead Redemption, Max Payne, Bully, L.A. Noire, Manhunt. Rockstar North (Единбург) раніше називалась DMA Design — вони зробили першу GTA (1997). Take-Two відома жорстким захистом своїх прав (наприклад, DMCA-запити проти фанатських проєктів Re3/reVC у 2021). Актуальну дату виходу GTA VI дивись лише на rockstargames.com — її вже переносили.','Rockstar Games is an American developer and publisher founded in New York in 1998 (Sam and Dan Houser, Terry Donovan, Jamie King, Gary Foreman); it belongs to Take-Two Interactive. Series: Grand Theft Auto, Red Dead Redemption, Max Payne, Bully, L.A. Noire, Manhunt. Rockstar North (Edinburgh) was formerly DMA Design, which made the first GTA (1997). Take-Two is known for enforcing its IP (e.g. DMCA takedowns of the Re3/reVC fan projects in 2021). For the current GTA VI release date, check rockstargames.com only, as it has already been delayed.'],
+[/mojang|моджанг|notch|нотч|нотч|markus persson|маркус персс|jeb\b|бергенстен|bergensten|хто створив (майнкрафт|minecraft)|who (made|created|invented) minecraft|автор (майнкрафт|minecraft)/,'Minecraft створив швед Маркус «Notch» Перссон: перша публічна версія — 2009 рік, повний реліз Java Edition — 18 листопада 2011. Студію Mojang заснували Маркус Перссон, Карл Манне та Якоб Порсер (Стокгольм). У 2014 році Microsoft купила Mojang разом з Minecraft приблизно за 2,5 млрд доларів, і Notch залишив компанію. Головним розробником гри потім став Йенс «Jeb» Бергенстен. Інші ігри студії: Minecraft Dungeons, Minecraft Legends. Minecraft і Mojang — торгові марки Mojang/Microsoft, а LankciWorld — неофіційний сервер, не пов’язаний з Mojang.','Minecraft was created by Swedish developer Markus “Notch” Persson: the first public version came in 2009 and Java Edition was fully released on 18 November 2011. Mojang was founded by Markus Persson, Carl Manneh and Jakob Porsér (Stockholm). In 2014 Microsoft bought Mojang with Minecraft for about $2.5 billion and Notch left. Jens “Jeb” Bergensten then became lead developer. Other Mojang games: Minecraft Dungeons, Minecraft Legends. Minecraft and Mojang are trademarks of Mojang/Microsoft; LankciWorld is an unofficial server not affiliated with Mojang.'],
+[/valve|вальв|gabe newell|гейб ньюелл|half.?life|халф.?лайф|counter.?strike|контр.?страйк|\bcs2\b|\bdota/,'Valve — американська компанія з Белв’ю (штат Вашингтон), заснована 1996 року Гейбом Ньюеллом і Майком Гаррінгтоном, колишніми працівниками Microsoft. Серії: Half-Life, Portal, Left 4 Dead, Counter-Strike (почалась як мод до Half-Life), Dota 2. Valve також володіє магазином Steam.','Valve is an American company from Bellevue, Washington, founded in 1996 by Gabe Newell and Mike Harrington, both ex-Microsoft. Series: Half-Life, Portal, Left 4 Dead, Counter-Strike (which began as a Half-Life mod) and Dota 2. Valve also runs the Steam store.'],
+[/nintendo|нінтендо|miyamoto|міямото|mario|маріо|zelda|зельда|pok[eé]mon|покемон/,'Nintendo — японська компанія з Кіото, заснована 1889 року (спочатку робила гральні карти). Шигеру Міямото створив Mario, The Legend of Zelda та Donkey Kong. Pokémon придумав Сатосі Таджірі (студія Game Freak), а видає його Nintendo разом із The Pokémon Company. Nintendo дуже суворо захищає свою інтелектуальну власність.','Nintendo is a Japanese company from Kyoto, founded in 1889 (it first made playing cards). Shigeru Miyamoto created Mario, The Legend of Zelda and Donkey Kong. Pokémon was created by Satoshi Tajiri (Game Freak) and is published with Nintendo and The Pokémon Company. Nintendo protects its intellectual property very strictly.'],
+[/cd projekt|сд проект|сі.?ді проект|відьмак|witcher|cyberpunk|кіберпанк|сапковськ|sapkowski/,'CD Projekt (Варшава, Польща) заснували 1994 року Марцін Івінський і Міхал Кічинський. Студія CD Projekt RED зробила серію The Witcher (за книгами Анджея Сапковського; The Witcher 3 — 2015) і Cyberpunk 2077 (грудень 2020, доповнення Phantom Liberty — 2023). Також компанії належить магазин GOG.','CD Projekt (Warsaw, Poland) was founded in 1994 by Marcin Iwiński and Michał Kiciński. Its studio CD Projekt RED made The Witcher series (based on Andrzej Sapkowski’s books; The Witcher 3 in 2015) and Cyberpunk 2077 (December 2020, Phantom Liberty expansion in 2023). The company also owns the GOG store.'],
+[/bethesda|бетесда|skyrim|скайрім|fallout|фолаут|фоллаут|todd howard|тодд говард|elder scrolls|starfield/,'Bethesda Game Studios (штат Меріленд) відома серіями The Elder Scrolls (Skyrim — 2011) і Fallout, а також Starfield (2023); творчий керівник — Тодд Говард. Оригінальні ігри Fallout робила Interplay, права на серію Bethesda купила 2007 року. З 2021 року Bethesda та її власник ZeniMax належать Microsoft.','Bethesda Game Studios (Maryland) is known for The Elder Scrolls (Skyrim, 2011), Fallout and Starfield (2023); Todd Howard leads its creative direction. The original Fallout games were made by Interplay, and Bethesda bought the series rights in 2007. Since 2021 Bethesda and its owner ZeniMax belong to Microsoft.'],
+[/epic games|епік геймс|fortnite|фортнайт|tim sweeney|тім свіні|unreal engine|анріал/,'Epic Games (штат Північна Кароліна) заснував 1991 року Тім Свіні. Компанія робить Unreal Engine, Fortnite (2017) і серію Gears of War (її створив сам Epic), а з 2018 року має магазин Epic Games Store.','Epic Games (North Carolina) was founded in 1991 by Tim Sweeney. It makes Unreal Engine, Fortnite (2017) and created the Gears of War series, and has run the Epic Games Store since 2018.'],
+[/riot games|ріот|league of legends|\blol\b|valorant|валорант|arcane|аркейн/,'Riot Games заснували 2006 року в Лос-Анджелесі Брендон Бек і Марк Мерріл; з 2011 року вона належить Tencent. Ігри: League of Legends (2009), Valorant (2020), Teamfight Tactics; за всесвітом LoL знятий серіал Arcane.','Riot Games was founded in 2006 in Los Angeles by Brandon Beck and Marc Merrill and has been owned by Tencent since 2011. Games: League of Legends (2009), Valorant (2020), Teamfight Tactics; the LoL universe also has the Arcane series.'],
+[/blizzard|близзард|бліззард|world of warcraft|\bwow\b|overwatch|овервотч|diablo|діабло|starcraft|старкрафт/,'Blizzard Entertainment заснована 1991 року (спершу як Silicon & Synapse) і базується в Ірвайні, Каліфорнія. Серії: Warcraft / World of Warcraft, Diablo, StarCraft, Overwatch. У 2023 році Microsoft завершила купівлю Activision Blizzard.','Blizzard Entertainment was founded in 1991 (originally as Silicon & Synapse) and is based in Irvine, California. Series: Warcraft / World of Warcraft, Diablo, StarCraft, Overwatch. Microsoft completed its purchase of Activision Blizzard in 2023.'],
+[/fromsoftware|from software|фромсофтвер|міядзакі|miyazaki|dark souls|дарк соулс|елден рінг|elden ring|bloodborne|блудборн/,'FromSoftware — японська студія з Токіо (заснована 1986 року), яку очолює Хідетака Міядзакі. Його ігри: Demon’s Souls (2009), Dark Souls (2011), Bloodborne (2015), Sekiro (2019) та Elden Ring (2022, світ створено разом із письменником Джорджем Р. Р. Мартіном).','FromSoftware is a Japanese studio from Tokyo (founded in 1986) led by Hidetaka Miyazaki. His games: Demon’s Souls (2009), Dark Souls (2011), Bloodborne (2015), Sekiro (2019) and Elden Ring (2022, with world lore by author George R. R. Martin).'],
+[/kojima|кодзіма|metal gear|мет[аe]л гір|death stranding|konami|конамі|silent hill|сайлент хілл/,'Хідео Кодзіма створив серію Metal Gear (Konami, 1987), а 2015 року пішов з Konami і заснував Kojima Productions, яка випустила Death Stranding (2019). Серіями Silent Hill і Metal Gear досі володіє Konami.','Hideo Kojima created the Metal Gear series at Konami (1987), left Konami in 2015 and founded Kojima Productions, which released Death Stranding (2019). Konami still owns Silent Hill and Metal Gear.'],
+[/gsc game|\bgsc\b|гсц|стalker|stalker|сталкер|4a games|metro (2033|exodus|last light)|метро 2033|frogwares|sherlock holmes.*(frogwares|гра)|українськ\S* (студі|розробник|геймдев)/,'Українські студії: GSC Game World (Київ, 1995; засновник Сергій Григорович) — серія S.T.A.L.K.E.R. (перша частина 2007, S.T.A.L.K.E.R. 2: Heart of Chornobyl вийшла у 2024); 4A Games (заснована у Києві, серія Metro за романами Дмитра Глуховського); Frogwares (Київ) — ігри про Шерлока Холмса.','Ukrainian studios: GSC Game World (Kyiv, 1995; founder Sergiy Grygorovych) — the S.T.A.L.K.E.R. series (first game 2007, S.T.A.L.K.E.R. 2: Heart of Chornobyl released in 2024); 4A Games (founded in Kyiv, the Metro series based on Dmitry Glukhovsky’s novels); Frogwares (Kyiv) — Sherlock Holmes games.'],
+[/ubisoft|юбісофт|assassin.?s creed|far cry|electronic arts|\bea sports\b|capcom|капком|resident evil|резидент евіл|street fighter|\bsega\b|сега|sonic|соні[кч]/,'Коротко: Ubisoft (Франція, 1986, брати Гійомо) — Assassin’s Creed, Far Cry; Electronic Arts (США, 1982, Тріп Гокінс) — The Sims, Battlefield, EA Sports FC; Capcom (Осака, 1979) — Resident Evil, Street Fighter, Monster Hunter; Sega (Японія, 1960) — Sonic the Hedgehog, Yakuza.','In short: Ubisoft (France, 1986, Guillemot brothers) — Assassin’s Creed, Far Cry; Electronic Arts (USA, 1982, Trip Hawkins) — The Sims, Battlefield, EA Sports FC; Capcom (Osaka, 1979) — Resident Evil, Street Fighter, Monster Hunter; Sega (Japan, 1960) — Sonic the Hedgehog, Yakuza.'],
+[/stardew|eric barone|concernedape|terraria|террарі|re-?logic|hollow knight|silksong|team cherry|among us|innersloth|five nights|fnaf|scott cawthon|cuphead|supergiant|no man.?s sky|hello games/,'Інді-автори: Stardew Valley (2016) зробив один розробник — Ерік Барон (ConcernedApe); Terraria (2011) — студія Re-Logic; Hollow Knight (2017) і Silksong (2025) — австралійська Team Cherry; Among Us — Innersloth; Five Nights at Freddy’s (2014) — Скотт Коутон; Hades (2020) — Supergiant Games; No Man’s Sky — Hello Games.','Indie creators: Stardew Valley (2016) was made by one developer, Eric Barone (ConcernedApe); Terraria (2011) by Re-Logic; Hollow Knight (2017) and Silksong (2025) by Australia’s Team Cherry; Among Us by Innersloth; Five Nights at Freddy’s (2014) by Scott Cawthon; Hades (2020) by Supergiant Games; No Man’s Sky by Hello Games.'],
+[/авторськ|авторск|copyright|dmca|піратств|piracy|\beula\b|торгов\S* марк|trademark|fair use|usage.?guidelines/,'Я не юрист, тож це загальна інформація. Авторське право виникає автоматично в момент створення твору (Бернська конвенція; в Україні — Закон «Про авторське право і суміжні права») і зазвичай діє весь час життя автора + 70 років. Воно охоплює код, арт, музику, сюжет і персонажів ігор; назви й логотипи додатково захищені торговими марками. На практиці: не використовуй чужі моди, текстури, музику чи скіни без дозволу, перевір ліцензію (MIT, CC BY тощо) і вказуй авторство. Для Minecraft діють EULA та Commercial Usage Guidelines від Mojang (minecraft.net/usage-guidelines): серверам, зокрема, не можна продавати те, що дає несправедливу ігрову перевагу (pay-to-win) — актуальні правила читай там.','I am not a lawyer, so this is general information. Copyright arises automatically when a work is created (Berne Convention; in Ukraine, the Law on Copyright and Related Rights) and usually lasts for the author’s lifetime + 70 years. It covers game code, art, music, story and characters; names and logos are additionally protected by trademarks. In practice: do not use other people’s mods, textures, music or skins without permission, check the licence (MIT, CC BY, etc.) and credit the author. Minecraft is covered by Mojang’s EULA and Commercial Usage Guidelines (minecraft.net/usage-guidelines): servers, among other things, must not sell anything that gives an unfair gameplay advantage (pay-to-win); read the current rules there.'],
+[/забули пароль|забув пароль|забула пароль|забыл пароль|не пам.ятаю пароль|forgot.{0,12}password|reset.{0,10}password|скинути пароль|відновити пароль|акаунт|аккаунт|account|кабінет|реєстрац|зареєструват|register|sign.?up|аватар|банер|banner|прив.?яз\S* нік|link accept/,'Вкладка «Акаунт»: тут є «Вхід» і «Реєстрація» (нік 3–16 символів латиницею, пошта та пароль від 8 символів). Пошта потрібна для відновлення пароля: на екрані входу натисни «Забули пароль?», введи пошту, отримай 6-значний код, введи його та новий пароль. У кабінеті: нік, дата створення, роль і пошта; блок «Нік Minecraft» (прив’язка: у грі через AuthMe напиши /link accept); «Безпека» (захист входу з нового IP, блокування, історія входів); «Люди» (пошук за ніком, підписки); кнопки «Змінити аватар» і «Змінити банер»; скін береться з Ely.by.','The “Account” tab has “Login” and “Register” (nickname 3–16 Latin characters, email and a password of 8+ characters). The email is used for password recovery: on the login screen press “Forgot password?”, enter your email, get a 6-digit code, then enter it with a new password. The cabinet shows your nickname, creation date, role and email; a “Minecraft nickname” block (linking: in-game via AuthMe type /link accept); “Security” (login protection for new IPs, lock, login history); “People” (search by nickname, follows); “Change avatar” and “Change banner” buttons; the skin comes from Ely.by.'],
+[/стрічк|стрічц|стрiчк|\bfeed\b|ресурспак|resource ?pack|модерац|moderation|опублікув\S* (мод|скін|карт)|вкладк|вкладці/,'Вкладка «Стрічка»: тут люди (з акаунтом) публікують моди, ресурспаки, карти й скіни. Є фільтр за типом, лайки та скарги; на вкладці «Опублікувати» створюєш пост із файлом, «Мої пости» показує твої публікації, а «Модерація» доступна лише персоналу: кожен новий пост спершу перевіряє модератор. Вкладка «Підтримка» — це звернення до адміністрації (опис проблеми й за потреби скріншот). Окрема вкладка «Акаунт» — вхід, кабінет, аватар і банер, безпека.','The “Feed” tab is where people (with an account) publish mods, resource packs, maps and skins. It has a type filter, likes and reports; on “Publish” you create a post with a file, “My posts” lists your publications, and “Moderation” is for staff only: every new post is checked by a moderator first. The “Support” tab is for messages to the administration (describe the problem and optionally attach a screenshot). The separate “Account” tab covers login, cabinet, avatar and banner, and security.']];
+var _p3=localReply;
+localReply=function(q){
+  var t=q.toLowerCase().replace(/ё/g,'е'),i,d,g;
+  for(i=0;i<5;i++)if(KB[i].k.test(t))return _p3(q); /* кризові/емоційні — стара логіка */
+  for(i=0;i<DEVKB.length;i++)if(DEVKB[i][0].test(t)){d=V2.dl(q)||lang;g=(d==='ua'||d==='ru')?1:2;return {t:DEVKB[i][g],v2:1,links:false};}
+  return _p3(q);
+};
 /* Кризові фрази PL/IT/FR — додаються до існуючого правила KB[0] */
 KB[0].k=new RegExp(KB[0].k.source+'|chcę umrzeć|chce umrzec|chcę się zabić|nie chcę żyć|nie chce zyc|samobójstw|voglio morire|vorrei morire|je veux mourir|envie de mourir|me suicider|me tuer');
 /* Тема AI: та сама загальна система теми сайту (window.lwTheme) */
@@ -3174,7 +3237,7 @@ var NAV={ua:'Акаунт',en:'Account',pl:'Konto',it:'Account',fr:'Compte'};
 /* ── Тексти (UA / EN; PL / IT / FR поки показують англійську) ── */
 var T={
 ua:{
-title:'АКАУНТ',loading:'Завантаження…',
+title:'АКАУНТ',lblEmail:'Пошта',needEmailH:'Додай пошту',needEmailP:'Твій акаунт створено до оновлення, тому пошти в ньому ще немає. Вкажи справжню пошту: вона потрібна, щоб відновити пароль і захистити акаунт від зламу. Без цього кабінет недоступний.',srvTitle:'Статус сервера (власник)',srvNote:'Керує тим, що бачать усі вгорі сайту. «Авто» — статус береться з сервера.',srvMode:'Режим',srvAuto:'Авто (з сервера)',srvOn:'Завжди онлайн',srvOff:'Завжди офлайн',srvOnline:'Гравців онлайн (для режиму «онлайн»)',srvMax:'Максимум гравців',srvSave:'Зберегти статус',srvSaved:'Статус збережено ✓',e_srv_bad:'Некоректні числа.',hintEmail:'Потрібна для відновлення пароля. Вкажи справжню — на неї прийде код.',btnForgot:'Забули пароль?',forgotTitle:'ВІДНОВЛЕННЯ ПАРОЛЯ',forgotHint:'Введи пошту, яку вказував(ла) при реєстрації. Ми надішлемо 6-значний код.',btnSendCode:'Надіслати код',lblCode:'Код з листа',lblNewPass:'Новий пароль',btnChangePass:'Змінити пароль',backLogin:'← До входу',forgotSent:'Якщо така пошта є в системі, ми надіслали на неї код. Він діє 10 хвилин.',pwChanged:'Пароль змінено. Тепер увійди з новим паролем ✓',rowEmail:'Пошта',emailAddH:'Додай пошту для відновлення пароля',btnAddEmail:'Зберегти пошту',emailSaved:'Пошту збережено ✓',e_email_bad:'Некоректна пошта.',e_email_taken:'Ця пошта вже використовується.',e_invalid_code:'Невірний код.',e_expired:'Код прострочено. Запроси новий.',e_too_many:'Забагато спроб. Запроси новий код.',e_no_fn:'Відновлення пароля ще не налаштовано на сервері (власнику: розгорнути функцію lw-auth).',e_schema:'Сховище Supabase налаштоване неправильно (схема бази несумісна). Власнику сайту потрібно виконати файл supabase-setup.sql у SQL Editor.',loading:'Завантаження…',
 noLib:'Не вдалося завантажити модуль акаунтів. Перевір інтернет і онови сторінку.',
 tabLogin:'Вхід',tabReg:'Реєстрація',
 lblNick:'Нік на сайті',hintNick:'3–16 символів: латинські літери, цифри та _',
@@ -3235,7 +3298,7 @@ e_no_profile:'Профіль не знайдено. Спробуй вийти й
 e_generic:'Щось пішло не так. Спробуй ще раз; якщо повторюється — напиши власнику сайту. Код помилки:'
 },
 en:{
-title:'ACCOUNT',loading:'Loading…',
+title:'ACCOUNT',lblEmail:'Email',needEmailH:'Add your email',needEmailP:'Your account was created before the update, so it has no email yet. Enter a real email: it is needed to recover your password and protect the account. The cabinet is locked until you do.',srvTitle:'Server status (owner)',srvNote:'Controls what everyone sees at the top of the site. “Auto” uses the real server status.',srvMode:'Mode',srvAuto:'Auto (from server)',srvOn:'Always online',srvOff:'Always offline',srvOnline:'Players online (for “online” mode)',srvMax:'Max players',srvSave:'Save status',srvSaved:'Status saved ✓',e_srv_bad:'Invalid numbers.',hintEmail:'Needed to recover your password. Use a real one: the code is sent there.',btnForgot:'Forgot password?',forgotTitle:'PASSWORD RECOVERY',forgotHint:'Enter the email you used when registering. We will send a 6-digit code.',btnSendCode:'Send code',lblCode:'Code from the email',lblNewPass:'New password',btnChangePass:'Change password',backLogin:'← Back to login',forgotSent:'If this email exists, we sent a code to it. It is valid for 10 minutes.',pwChanged:'Password changed. Log in with the new password ✓',rowEmail:'Email',emailAddH:'Add an email to recover your password',btnAddEmail:'Save email',emailSaved:'Email saved ✓',e_email_bad:'Invalid email.',e_email_taken:'This email is already in use.',e_invalid_code:'Wrong code.',e_expired:'The code has expired. Request a new one.',e_too_many:'Too many attempts. Request a new code.',e_no_fn:'Password recovery is not set up on the server yet (owner: deploy the lw-auth function).',e_schema:'Supabase storage is misconfigured (incompatible database schema). The site owner must run supabase-setup.sql in the SQL Editor.',loading:'Loading…',
 noLib:'Could not load the account module. Check your connection and reload the page.',
 tabLogin:'Log in',tabReg:'Sign up',
 lblNick:'Site nickname',hintNick:'3–16 characters: Latin letters, digits and _',
@@ -3324,7 +3387,8 @@ try{
 }catch(e){console.error('[LW account] createClient',e);}
 
 /* ── Стан ── */
-var state={ready:false,mode:'login',busy:false,user:null,acc:null,msg:null,form:{},confirmUnlink:false,sec:null,prof:null,view:null,found:[]};
+var EMAIL_RE=/^[^@\s]+@[^@\s]+\.[^@\s]+$/;
+var state={rem:undefined,ready:false,mode:'login',busy:false,user:null,acc:null,msg:null,form:{},confirmUnlink:false,sec:null,prof:null,view:null,found:[]};
 var started=false,timer=null,tick=0,polling=false;
 window.__lw={sb:sb,user:function(){return state.user;},uid:function(){return state.user&&state.user.id;},ensure:async function(){if(!started){started=true;await init();}}};
 
@@ -3338,6 +3402,10 @@ function setMsg(kind,key){state.msg={k:kind,key:key,detail:''};}
 
 function mapErr(e){
   var m=(e&&e.message)||'',c=(e&&(e.code||e.error_code))||'';
+  if(/database schema is invalid|schema.{0,20}incompatible/i.test(m))return 'e_schema';
+  if(/email_taken/.test(m))return 'e_email_taken';
+  if(/email_bad/.test(m))return 'e_email_bad';
+  if(/Failed to send a request to the Edge Function|Function not found|FunctionsFetchError|FunctionsRelayError/i.test(m+(e&&e.name||'')))return 'e_no_fn';
   var known=['site_banned','too_many_pending','too_many_posts','bad_file_type','file_required','file_missing','too_many_reports','forbidden','file_or_link','cannot_follow_self','bad_path','consent_required','too_fast','not_found','invalid_mc_nick','already_linked','relink_cooldown','mc_nick_taken','too_many_requests','nick_busy','not_linked','not_authenticated','no_profile'];
   for(var i=0;i<known.length;i++){if(m.indexOf(known[i])>-1)return 'e_'+known[i];}
   if(c==='PGRST202'||/Could not find the function/i.test(m))return 'e_no_sql';
@@ -3389,6 +3457,7 @@ function msgEl(){
 
 /* ── Екрани ── */
 function viewAuth(){
+  if(state.mode==='forgot'||state.mode==='forgot2')return viewForgot();
   var reg=state.mode==='reg';
   function tab(mode,label){
     return h('button',{type:'button',class:'ac-tab'+(state.mode===mode?' active':''),role:'tab','aria-selected':state.mode===mode?'true':'false',text:label,
@@ -3398,12 +3467,16 @@ function viewAuth(){
     h('label',{class:'sp-lab','for':'acNick',text:t('lblNick')}),
     inp('acNick','text',{autocomplete:'username',maxlength:'16',inputmode:'text'}),
     reg?h('div',{class:'sp-hint',text:t('hintNick')}):null,
+    reg?h('label',{class:'sp-lab','for':'acEmail',text:t('lblEmail')}):null,
+    reg?inp('acEmail','email',{autocomplete:'email',maxlength:'254',inputmode:'email'}):null,
+    reg?h('div',{class:'sp-hint',text:t('hintEmail')}):null,
     h('label',{class:'sp-lab','for':'acPass',text:t('lblPass')}),
     inp('acPass','password',{autocomplete:reg?'new-password':'current-password',maxlength:'72'}),
     reg?h('div',{class:'sp-hint',text:t('hintPass')}):null,
     reg?h('label',{class:'sp-lab','for':'acPass2',text:t('lblPass2')}):null,
     reg?inp('acPass2','password',{autocomplete:'new-password',maxlength:'72'}):null,
-    h('button',{class:'sp-btn',type:'submit',disabled:state.busy,text:reg?t('btnReg'):t('btnLogin')})
+    h('button',{class:'sp-btn',type:'submit',disabled:state.busy,text:reg?t('btnReg'):t('btnLogin')}),
+    reg?null:h('button',{type:'button',class:'sp-btn2',style:'margin-top:8px',disabled:state.busy,text:t('btnForgot'),onclick:function(){state.mode='forgot';state.msg=null;render();}})
   ]);
   return [h('div',{class:'sp-box'},[
     h('h2',{class:'sp-h',text:t('title')}),
@@ -3411,6 +3484,40 @@ function viewAuth(){
     form,
     msgEl()
   ])];
+}
+
+function viewForgot(){
+  var s2=state.mode==='forgot2';
+  var form=h('form',{novalidate:true,onsubmit:function(ev){ev.preventDefault();if(s2)doForgotConfirm();else doForgotSend();}},[
+    h('label',{class:'sp-lab','for':'acFEmail',text:t('lblEmail')}),
+    inp('acFEmail','email',{autocomplete:'email',maxlength:'254',inputmode:'email'}),
+    s2?h('label',{class:'sp-lab','for':'acCode',text:t('lblCode')}):null,
+    s2?inp('acCode','text',{autocomplete:'one-time-code',maxlength:'6',inputmode:'numeric'}):null,
+    s2?h('label',{class:'sp-lab','for':'acNew',text:t('lblNewPass')}):null,
+    s2?inp('acNew','password',{autocomplete:'new-password',maxlength:'72'}):null,
+    s2?h('div',{class:'sp-hint',text:t('hintPass')}):null,
+    s2?h('label',{class:'sp-lab','for':'acNew2',text:t('lblPass2')}):null,
+    s2?inp('acNew2','password',{autocomplete:'new-password',maxlength:'72'}):null,
+    h('button',{class:'sp-btn',type:'submit',disabled:state.busy,text:s2?t('btnChangePass'):t('btnSendCode')}),
+    s2?h('button',{type:'button',class:'sp-btn2',style:'margin-top:8px',disabled:state.busy,text:t('btnSendCode'),onclick:doForgotSend}):null
+  ]);
+  return [h('div',{class:'sp-box'},[
+    h('h2',{class:'sp-h',text:t('forgotTitle')}),
+    s2?null:h('p',{class:'sp-note',text:t('forgotHint')}),
+    form,
+    h('button',{type:'button',class:'sp-btn2',style:'margin-top:8px',text:t('backLogin'),onclick:function(){state.mode='login';state.msg=null;render();}}),
+    msgEl()
+  ])];
+}
+
+function emailRow(){
+  if(state.rem)return row(t('rowEmail'),state.rem);
+  if(state.rem!==null)return null;
+  return h('form',{novalidate:true,onsubmit:function(ev){ev.preventDefault();doAddEmail();}},[
+    h('label',{class:'sp-lab','for':'acAddEm',text:t('emailAddH')}),
+    inp('acAddEm','email',{autocomplete:'email',maxlength:'254',inputmode:'email'}),
+    h('button',{class:'sp-btn',type:'submit',disabled:state.busy,text:t('btnAddEmail')})
+  ]);
 }
 
 function row(k,v,badge){
@@ -3429,7 +3536,8 @@ function viewCabinet(){
     ]),
     row(t('rowNick'),a.nick),
     row(t('rowCreated'),fmtDate(a.created_at,false)),
-    role?row(t('rowRole'),role):null
+    role?row(t('rowRole'),role):null,
+    emailRow()
   ]);
 
   var kids=[h('h2',{class:'sp-h',text:t('mcTitle')})];
@@ -3473,10 +3581,51 @@ function viewCabinet(){
   var showSec=!!(a.mc_nick&&state.sec);
   if(!showSec)kids.push(msgEl());
   var out=[cab,h('div',{class:'sp-box'},kids)];
+  var spn=srvPanel();if(spn)out.push(spn);
   if(showSec)out.push(viewSecurity());
   if(state.view)return [viewProfile(state.view,false)];
   if(state.prof){out.unshift(viewProfile(state.prof,true));out.push(viewPeople());}
   return out;
+}
+
+function viewNeedEmail(){
+  return [h('div',{class:'sp-box'},[
+    h('h2',{class:'sp-h',text:t('needEmailH')}),
+    h('p',{class:'sp-note',text:t('needEmailP')}),
+    h('form',{novalidate:true,onsubmit:function(ev){ev.preventDefault();doAddEmail();}},[
+      h('label',{class:'sp-lab','for':'acAddEm',text:t('lblEmail')}),
+      inp('acAddEm','email',{autocomplete:'email',maxlength:'254',inputmode:'email'}),
+      h('button',{class:'sp-btn',type:'submit',disabled:state.busy,text:t('btnAddEmail')})
+    ]),
+    h('button',{type:'button',class:'sp-btn2',style:'margin-top:8px',disabled:state.busy,text:t('logout'),onclick:doLogout}),
+    msgEl()
+  ])];
+}
+
+function srvPanel(){
+  if(!state.acc||state.acc.role!=='owner'||!state.srv)return null;
+  var f=state.srvF||(state.srvF={mode:state.srv.mode||'auto',online:state.srv.online||0,max:state.srv.max||24});
+  var sel=document.createElement('select');sel.className='sp-in';sel.id='srvMode';
+  [['auto',t('srvAuto')],['online',t('srvOn')],['offline',t('srvOff')]].forEach(function(o){var op=document.createElement('option');op.value=o[0];op.textContent=o[1];if(o[0]===f.mode)op.selected=true;sel.appendChild(op);});
+  sel.onchange=function(){f.mode=sel.value;};
+  function num(id,key){var i=document.createElement('input');i.type='number';i.className='sp-in';i.id=id;i.min=0;i.max=10000;i.value=f[key];i.oninput=function(){f[key]=i.value;};return i;}
+  return h('form',{class:'sp-box',novalidate:true,onsubmit:function(ev){ev.preventDefault();doSrvSave();}},[
+    h('h2',{class:'sp-h',text:t('srvTitle')}),h('p',{class:'sp-note',text:t('srvNote')}),
+    h('label',{class:'sp-lab','for':'srvMode',text:t('srvMode')}),sel,
+    h('label',{class:'sp-lab','for':'srvOnl',text:t('srvOnline')}),num('srvOnl','online'),
+    h('label',{class:'sp-lab','for':'srvMax',text:t('srvMax')}),num('srvMax','max'),
+    h('button',{class:'sp-btn',type:'submit',disabled:state.busy,text:t('srvSave')})
+  ]);
+}
+function doSrvSave(){
+  return run(async function(){
+    var f=state.srvF,on=parseInt(f.online,10),mx=parseInt(f.max,10);
+    if(!(mx>=1&&mx<=10000)||!(on>=0&&on<=mx)){setErr('e_srv_bad');return;}
+    var r=await sb.rpc('set_server_status',{p_mode:f.mode,p_online:on,p_max:mx});
+    if(r.error)throw r.error;
+    state.srv=r.data;setMsg('ok','srvSaved');
+    if(window.lwRefreshStatus)window.lwRefreshStatus();
+  });
 }
 
 function render(){
@@ -3487,6 +3636,8 @@ function render(){
     nodes=[h('div',{class:'sp-box'},[h('p',{class:'sp-msg err',text:t('noLib')})])];
   }else if(!state.user||!state.acc){
     nodes=viewAuth();
+  }else if(state.rem===null){
+    nodes=viewNeedEmail();
   }else{
     nodes=viewCabinet();
   }
@@ -3517,6 +3668,8 @@ async function loadAccount(){
   if(r.data&&r.data.mc_nick){
     try{var sr=await sb.rpc('get_security');state.sec=sr.error?null:sr.data;}catch(e){state.sec=null;}
   }else{state.sec=null;}
+  try{if(state.acc&&state.acc.role==='owner'){var sr=await sb.rpc('get_server_status');state.srv=sr.error?undefined:sr.data;state.srvF=null;}}catch(e){}
+  try{var er=await sb.rpc('my_recovery_email');state.rem=er.error?undefined:(er.data||null);}catch(e){state.rem=undefined;}
   try{var pr=await sb.rpc('get_profile',{p_nick:r.data.nick});state.prof=pr.error?null:pr.data;}catch(e){state.prof=null;}
   startTimer();
   return r.data;
@@ -3529,6 +3682,11 @@ function doRegister(){
     if(!NICK_RE.test(nick)){setErr('e_nick_format');return;}
     if(p1.length<MIN_PASS){setErr('e_pass_short');return;}
     if(p1!==p2){setErr('e_pass_mismatch');return;}
+    var em=(state.form.acEmail||'').trim().toLowerCase();
+    if(!EMAIL_RE.test(em)||em.length>254){setErr('e_email_bad');return;}
+    var ea=await sb.rpc('email_available',{p_email:em});
+    if(ea.error)throw ea.error;
+    if(ea.data===false){setErr('e_email_taken');return;}
     var av=await sb.rpc('nick_available',{p_nick:nick});
     if(av.error)throw av.error;
     if(av.data===false){setErr('e_nick_taken');return;}
@@ -3537,7 +3695,44 @@ function doRegister(){
     if(!s.data||!s.data.session){setErr('e_confirm_on');return;}
     state.user=s.data.session.user;
     state.form.acPass='';state.form.acPass2='';
+    try{var se=await sb.rpc('set_recovery_email',{p_email:em});if(se.error)console.error('[LW account] email',se.error);}catch(e2){console.error('[LW account] email',e2);}
     await loadAccount();
+  });
+}
+
+function doForgotSend(){
+  return run(async function(){
+    var em=(state.form.acFEmail||'').trim().toLowerCase();
+    if(!EMAIL_RE.test(em)){setErr('e_email_bad');return;}
+    var r=await sb.functions.invoke('lw-auth',{body:{action:'request',email:em}});
+    if(r.error)throw r.error;
+    state.mode='forgot2';setMsg('ok','forgotSent');
+  });
+}
+function doForgotConfirm(){
+  return run(async function(){
+    var em=(state.form.acFEmail||'').trim().toLowerCase(),code=(state.form.acCode||'').trim(),p1=state.form.acNew||'',p2=state.form.acNew2||'';
+    if(!EMAIL_RE.test(em)){setErr('e_email_bad');return;}
+    if(!/^\d{6}$/.test(code)){setErr('e_invalid_code');return;}
+    if(p1.length<MIN_PASS){setErr('e_pass_short');return;}
+    if(p1!==p2){setErr('e_pass_mismatch');return;}
+    var r=await sb.functions.invoke('lw-auth',{body:{action:'confirm',email:em,code:code,password:p1}});
+    if(r.error)throw r.error;
+    if(!r.data||!r.data.ok){setErr('e_'+((r.data&&r.data.error)||'invalid_code'));return;}
+    state.form.acCode='';state.form.acNew='';state.form.acNew2='';state.mode='login';setMsg('ok','pwChanged');
+  });
+}
+function doAddEmail(){
+  return run(async function(){
+    var em=(state.form.acAddEm||'').trim().toLowerCase();
+    if(!EMAIL_RE.test(em)){setErr('e_email_bad');return;}
+    var ea=await sb.rpc('email_available',{p_email:em});
+    if(ea.error)throw ea.error;
+    if(ea.data===false){setErr('e_email_taken');return;}
+    var r=await sb.rpc('set_recovery_email',{p_email:em});
+    if(r.error)throw r.error;
+    var er=await sb.rpc('my_recovery_email');
+    state.rem=er.data||null;setMsg('ok','emailSaved');
   });
 }
 
@@ -3632,10 +3827,12 @@ function uploadMedia(kind,file){
     var blob=await new Promise(function(res){resizeImg(file,av?256:1200,av?256:400,res);});
     if(!blob)throw 'e_bad_image';
     var path=state.user.id+'/'+kind+'.jpg';
-    var up=await sb.storage.from(av?'avatars':'banners').upload(path,blob,{upsert:true,contentType:'image/jpeg'});
-    if(up.error)throw up.error;
+    var bk=sb.storage.from(av?'avatars':'banners');
+    var up=await bk.upload(path,blob,{contentType:'image/jpeg'});
+    if(up.error&&/already exists|duplicate|409/i.test((up.error.message||'')+' '+(up.error.statusCode||'')))up=await bk.update(path,blob,{contentType:'image/jpeg'});
+    if(up.error){console.error('[LW upload] крок 1 (Storage):',up.error);throw up.error;}
     var r=await sb.rpc(av?'set_avatar':'set_banner',{p_path:path});
-    if(r.error)throw r.error;
+    if(r.error){console.error('[LW upload] крок 2 (RPC '+(av?'set_avatar':'set_banner')+'):',r.error);throw r.error;}
     state.prof=r.data;
   });
 }
@@ -4212,6 +4409,46 @@ render();
   if(mq&&mq.addEventListener)mq.addEventListener('change',function(){if(get()==='auto')apply('auto',true);});
   window.lwTheme={get:get,set:set,cycle:cycle};
   apply(get(),false);
+})();
+</script>
+<script>
+/* ❄ Зимовий дизайн увімкнений за замовчуванням. Кнопка ❄ у меню повертає класичний дизайн (запам'ятовується). */
+(function(){
+  var KEY='lwSeason',root=document.documentElement,b=document.getElementById('seasonBtn'),cv=document.createElement('canvas'),raf=0,fl=[],last=0;
+  cv.id='snowCv';cv.setAttribute('aria-hidden','true');document.body.appendChild(cv);
+  var cx=cv.getContext('2d'),still=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function on(){return root.getAttribute('data-season')==='winter';}
+  function mk(r){return{x:Math.random()*innerWidth,y:r?Math.random()*innerHeight:-8,r:Math.random()*2+.8,v:Math.random()*1.3+.6,d:Math.random()*6.283};}
+  function size(){cv.width=innerWidth;cv.height=innerHeight;var n=Math.min(55,Math.round(innerWidth*innerHeight/30000));while(fl.length<n)fl.push(mk(true));fl.length=n;}
+  function draw(t){
+    raf=0;
+    if(!on()||document.hidden)return;
+    if(!still&&t-last<33){raf=requestAnimationFrame(draw);return;}
+    last=t;
+    cx.clearRect(0,0,cv.width,cv.height);cx.fillStyle='rgba(255,255,255,.85)';cx.beginPath();
+    for(var i=0;i<fl.length;i++){
+      var f=fl[i];cx.moveTo(f.x+f.r,f.y);cx.arc(f.x,f.y,f.r,0,6.283);
+      if(!still){f.y+=f.v;f.d+=.02;f.x+=Math.sin(f.d)*.8;if(f.y>cv.height+8){f.y=-8;f.x=Math.random()*cv.width;}}
+    }
+    cx.fill();
+    if(!still)raf=requestAnimationFrame(draw);
+  }
+  function start(){if(!raf){last=0;raf=requestAnimationFrame(draw);}}
+  function sync(){
+    var w=on();
+    if(b){b.classList.toggle('active',w);b.setAttribute('aria-pressed',w?'true':'false');b.title=w?'Повернути класичний дизайн':'Зимовий дизайн';b.setAttribute('aria-label',b.title);}
+    if(w){size();start();}else{cancelAnimationFrame(raf);raf=0;}
+  }
+  if(b)b.addEventListener('click',function(){
+    var w=!on();
+    if(w)root.setAttribute('data-season','winter');else root.removeAttribute('data-season');
+    try{localStorage.setItem(KEY,w?'winter':'classic');}catch(e){}
+    sync();
+  });
+  var rt=0;addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(function(){if(on()){size();start();}},200);});
+  document.addEventListener('visibilitychange',function(){if(!document.hidden&&on())start();});
+  var g=document.getElementById('garland');if(g)g.remove();
+  sync();
 })();
 </script>
 </body>
